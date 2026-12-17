@@ -1,6 +1,6 @@
 # Stand: andreux-design-site
 
-Letzte Aktualisierung: 2026-11-12
+Letzte Aktualisierung: 2026-12-17
 
 ## Nächster Schritt
 
@@ -108,6 +108,14 @@ mit Andrés Wortlaut) steht in `doku/stand-bis-2026-10-02.md`.
       `uebergabe/`; Tintenkanten-Tabelle im Seitenskript um neue
       Anfangsglyphen ergänzen (Messlogik: Canvas bei 400px, erste
       eingefärbte Spalte, in em)
+- [ ] **Fallstudie KI-Landingpage-System.** André, 17.12.2026: „Die
+      Bewerbung Sitzung hat ein Paket bekommen wo quasi als Grundlage für
+      die Fallstudie des ki lp System gilt". Das Paket liegt in der
+      Bewerbungssitzung, hier ist nichts angekommen (iCloud
+      `Bewerbung 2026/Website/` zuletzt 13.11., geprüft 17.12.). Text kommt
+      wie immer bereinigt über `uebergabe/`. Grenze: System des aktuellen
+      Arbeitgebers, beschrieben, nicht gezeigt, keine Screenshots, keine
+      internen Zahlen. Reihenfolge zu GoTiger offen
 - [ ] **Bilder.** Grafiken rendert André selbst; vorbereitet werden laut
       Spezifikation vom 21.10. GoTiger und colibre, filo bleibt ohne Bild,
       one conference ohne Bild und Link. Kommt als eigene Runde über die
