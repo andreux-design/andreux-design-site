@@ -115,7 +115,10 @@ mit Andrés Wortlaut) steht in `doku/stand-bis-2026-10-02.md`.
       `Bewerbung 2026/Website/` zuletzt 13.11., geprüft 17.12.). Text kommt
       wie immer bereinigt über `uebergabe/`. Grenze: System des aktuellen
       Arbeitgebers, beschrieben, nicht gezeigt, keine Screenshots, keine
-      internen Zahlen. Reihenfolge zu GoTiger offen
+      internen Zahlen. **Kommt vor GoTiger** (André 17.12.2026, Auswahl
+      „KI-LP zuerst“ auf meine Empfehlung, weil es nicht auf Bilder wartet).
+      Ablauf: Bewerbungssitzung schreibt und misst den Text, legt die
+      bereinigte Fassung nach iCloud, dann hier die erste Fallstudienseite
 - [ ] **Bilder.** Grafiken rendert André selbst; vorbereitet werden laut
       Spezifikation vom 21.10. GoTiger und colibre, filo bleibt ohne Bild,
       one conference ohne Bild und Link. Kommt als eigene Runde über die
